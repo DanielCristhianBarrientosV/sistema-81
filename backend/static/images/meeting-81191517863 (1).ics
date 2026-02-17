@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+PRODID:-//zoom.us//iCalendar Event//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+CLASS:PUBLIC
+BEGIN:VTIMEZONE
+TZID:America/La_Paz
+LAST-MODIFIED:20251211T094730Z
+TZURL:https://www.tzurl.org/zoneinfo-outlook/America/La_Paz
+X-LIC-LOCATION:America/La_Paz
+BEGIN:STANDARD
+TZNAME:-04
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0400
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTAMP:20260213T234725Z
+DTSTART;TZID=America/La_Paz:20260213T194500
+DTEND;TZID=America/La_Paz:20260214T194500
+SUMMARY:Maribel Quenta's Zoom
+UID:EVENTOMSl5zmWRve3hT3jnXgVLQ@zoom.us
+DESCRIPTION:Maribel Quenta le está invitando a una reunión de Zoom progra
+ mada.\nÚnase a la reunión de Zoom\nhttps://us06web.zoom.us/j/81191517863
+ ?pwd=9Df82HaFPlrKFMAwoTqGgApxYmQXfM.1\n\nID de reunión: 811 9151 7863\nC
+ ódigo de acceso: 262073\n\n---\n\nMóvil con un toque\n+12532050468\,\,81
+ 191517863#\,\,\,\,*262073# Estados Unidos\n+12532158782\,\,81191517863#\
+ ,\,\,\,*262073# Estados Unidos (Tacoma)\n\n\n---\n\nUnirse mediante SIP\
+ n• 81191517863@zoomcrc.com\n\nInstrucciones para unirse\nhttps://us06web
+ .zoom.us/meetings/81191517863/invitations?signature=6ew1UdHEjhrg7NOeDFCh
+ B1CI0kyyKUjwfqhUv1WRQVo\n\n
+TZID:America/La_Paz
+LOCATION:https://us06web.zoom.us/j/81191517863?pwd=9Df82HaFPlrKFMAwoTqGgA
+ pxYmQXfM.1
+RRULE:FREQ=WEEKLY;INTERVAL=1;BYDAY=MO,TU,WE,TH,FR
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
