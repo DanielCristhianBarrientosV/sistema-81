@@ -1,9 +1,5 @@
-# Ignorar carpetas pesadas de Python
 backend/venv/
-backend/__pycache__/
-*.pyc
-
-# Ignorar carpetas pesadas de React
-frontend/node_modules/
-frontend/.next/
+node_modules/
 .env
+__pycache__/
+*.pyc
